@@ -18,6 +18,14 @@ venv/
 data/*
 !data/.gitkeep
 
+# Keep only raw RAGTruth source files
+!data/ragtruth/
+data/ragtruth/*
+!data/ragtruth/raw/
+data/ragtruth/raw/*
+!data/ragtruth/raw/response.jsonl
+!data/ragtruth/raw/source_info.jsonl
+
 # Local model files
 models/*
 !models/.gitkeep
@@ -25,4 +33,3 @@ models/*
 # Generated results
 results/*
 !results/.gitkeep
-

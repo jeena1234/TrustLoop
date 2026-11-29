@@ -8,12 +8,16 @@ def run_stage1_parallel_pipeline(df_input):
     # Run LettuceDetect pipeline
     df_lettuce = run_lettuce_pipeline(df_input)
 
+    # Ensure both model outputs contain the same responses in the same order before combining their predictions for Stage 1 routing.
+    assert df_hhem["response_id"].equals(df_lettuce["response_id"]), \
+    "HHEM and LettuceDetect results are not aligned."
 
     df_stage1 = df_hhem.copy()
 
     df_stage1["lettuce_spans"] = df_lettuce["lettuce_spans"]
     df_stage1["lettuce_span_count"] = df_lettuce["lettuce_span_count"]
     df_stage1["lettuce_label"] = df_lettuce["lettuce_label"]
+    df_stage1["lettuce_latency"] = df_lettuce["lettuce_latency"]
 
     # Combine decisions
     def assign_stage1_route(row):
@@ -37,19 +41,6 @@ def run_stage1_parallel_pipeline(df_input):
         axis=1
     )
 
-    df_stage2_input = df_stage1[
-    df_stage1["stage1_route"] == "SEND_TO_STAGE2"
-    ].copy()
-
-     # Save outputs
-    df_stage1.to_csv(
-        "/content/drive/MyDrive/TrustLoop/results/parallel_stage1_results.csv",
-        index=False
-    )
-
-    df_stage2_input.to_csv(
-        "/content/drive/MyDrive/TrustLoop/results/stage2_input.csv",
-        index=False
-    )
+    df_stage2_input = df_stage1[df_stage1["stage1_route"] == "SEND_TO_STAGE2"].copy().reset_index(drop=True)
 
     return df_stage1, df_stage2_input

@@ -18,5 +18,4 @@ def get_lettuce_spans(detector, context, question, response):
         answer=response,
         output_format="spans"
     )
-
     return spans

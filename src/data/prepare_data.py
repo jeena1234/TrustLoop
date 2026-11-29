@@ -26,29 +26,17 @@ def prepare_master_data():
     df_source["source_id"] = df_source_id
     df_source.reset_index(drop=True, inplace= True)
 
-    # print(df_source.head(2))
-    # print(df_source.shape)
-    ## modify df_response_info 
-
-    df_response = df_response_info.drop(columns=["id"]).copy()
+    df_response = df_response_info.rename(columns={"id": "response_id"}).copy()
     df_response["hallucination_label"] = df_response["labels"].apply(lambda x: "GROUNDED" if len(x) == 0 else "HALLUCINATED")
     df_response = df_response.rename(columns={"labels": "hallucination_span"})
-    # print(df_response.head(2))
-    # print(df_response.shape)
-
-    ## Create the sub final dataframe 
 
     df_subfinal = df_source.merge(df_response, on = "source_id", how="inner")
-    # print(df_subfinal.shape)
-    # print(df_subfinal.columns)
-    # print(df_subfinal.head(2))
-    
     return df_subfinal
 
-def prepare_hhem_data():
+def prepare_evaluation_data():
     df_final = prepare_master_data()
-    df_hhem = df_final.drop(columns=["model","temperature","hallucination_span","quality"])
-    df_hhem_validate = df_hhem[df_hhem["split"]== "train"].copy()
-    df_hhem_test = df_hhem[df_hhem["split"]== "test"].copy()
-    return df_hhem_validate, df_hhem_test
+    df_eval = df_final.drop(columns=["model", "temperature", "hallucination_span", "quality"])
+    df_test = df_eval[df_eval["split"] == "test"].copy()
+    df_test = df_test.drop(columns=["split"])
+    return df_test.reset_index(drop=True)
 
