@@ -33,9 +33,3 @@ results/*
 !results/standalone/
 !results/evaluation/
 !results/analysis/
-
-# Detailed experimental results - temporarily keep local
-results/stage1/*.csv
-results/stage2/*.csv
-results/standalone/*.csv
-results/evaluation/trustloop_final_predictions.csv
