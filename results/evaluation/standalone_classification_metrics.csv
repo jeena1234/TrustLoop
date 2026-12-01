@@ -1,0 +1,2 @@
+Evaluator,Total Samples,Coverage (%),Accuracy (%),Precision (%),Recall (%),F1 (%),TN,FP,FN,TP
+Standalone GPT-4o,900,100,81.89,49.39,76.25,59.95,615,125,38,122

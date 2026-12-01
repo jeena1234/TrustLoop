@@ -1,0 +1,4 @@
+Evaluator,Total Samples,Resolved Samples,Deferred Samples,Coverage (%),Accuracy (%),Precision (%),Recall (%),F1 (%),TN,FP,FN,TP
+HHEM,900,671,229,74.56,90.16,66.92,79.09,72.5,518,43,23,87
+LettuceDetect,900,900,0,100.0,86.78,61.08,70.63,65.51,668,72,47,113
+Combined Stage 1,900,628,272,69.78,93.63,78.85,82.0,80.39,506,22,18,82

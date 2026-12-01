@@ -1,0 +1,3 @@
+Evaluator,Total Samples,Total LLM Requests,Total Execution Time (s),Average Processing Time per Sample (s)
+Standalone GPT-4o,900,900,2239.950366813,2.4888337409033334
+TrustLoop,900,272,1379.8720366549996,1.5331911518388885

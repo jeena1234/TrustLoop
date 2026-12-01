@@ -1,3 +1,4 @@
+# macOS files
 .DS_Store
 
 # Python cache files
@@ -13,18 +14,12 @@ venv/
 
 # Environment variables / API keys
 .env
+.env.*
+!.env.example
 
 # Local datasets
 data/*
 !data/.gitkeep
-
-# Keep only raw RAGTruth source files
-!data/ragtruth/
-data/ragtruth/*
-!data/ragtruth/raw/
-data/ragtruth/raw/*
-!data/ragtruth/raw/response.jsonl
-!data/ragtruth/raw/source_info.jsonl
 
 # Local model files
 models/*
@@ -33,3 +28,14 @@ models/*
 # Generated results
 results/*
 !results/.gitkeep
+!results/stage1/
+!results/stage2/
+!results/standalone/
+!results/evaluation/
+!results/analysis/
+
+# Detailed experimental results - temporarily keep local
+results/stage1/*.csv
+results/stage2/*.csv
+results/standalone/*.csv
+results/evaluation/trustloop_final_predictions.csv

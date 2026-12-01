@@ -1,0 +1,5 @@
+Metric,Standalone GPT-4o (%),TrustLoop (%),Absolute Improvement (pp),Relative Improvement (%)
+Accuracy (%),81.89,87.89,6.0,7.326901941629014
+Precision (%),49.39,62.94,13.549999999999997,27.434703381251257
+Recall (%),76.25,77.5,1.25,1.639344262295082
+F1 (%),59.95,69.47,9.519999999999996,15.879899916597157

@@ -1,0 +1,3 @@
+Evaluator,Total Pipeline Samples,Total LLM Requests,Input Tokens,Output Tokens,Cached Input Tokens,Uncached Input Tokens,Total Tokens,Cache Utilization (%),Average Tokens per LLM Request,Total API Cost (USD),Average API Cost per LLM Request (USD),Average API Cost per Pipeline Sample (USD)
+Standalone GPT-4o,900,900,1982283,100664,350336,1631947,2082947,17.673359454729724,2314.385555555556,5.5244275,0.0061382527777777,0.006138252777777777
+TrustLoop,900,272,603920,28765,41984,561936,632685,6.951914160816002,2326.047794117647,1.74497,0.0064153308823529,0.0019388555555555555

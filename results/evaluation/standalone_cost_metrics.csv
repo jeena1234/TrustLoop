@@ -1,0 +1,2 @@
+Evaluator,Total Requests,Input Tokens,Output Tokens,Cached Input Tokens,Uncached Input Tokens,Total Tokens,Cache Utilization (%),Average Tokens per Request,Total API Cost (USD),Average API Cost per Request (USD)
+Standalone GPT-4o,900,1982283,100664,350336,1631947,2082947,17.673359454729724,2314.3855555555556,5.5244275,0.006138252777777777

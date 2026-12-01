@@ -1,0 +1,8 @@
+{
+    "model": "gpt-4o",
+    "prompt_version": "V2",
+    "temperature": 0,
+    "max_output_tokens": 1500,
+    "total_samples": 272,
+    "total_execution_time_seconds": 684.2740525449997
+}

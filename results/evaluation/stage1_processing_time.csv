@@ -1,0 +1,2 @@
+total_samples,hhem_inference_seconds,lettuce_inference_seconds,combined_inference_seconds,average_inference_seconds,total_execution_seconds,additional_overhead_seconds
+900,617.8263473420003,51.3020965420014,669.1284438840017,0.743476048760002,695.5979841100001,26.469540225998344

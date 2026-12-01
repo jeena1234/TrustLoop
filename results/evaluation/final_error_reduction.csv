@@ -1,0 +1,3 @@
+Error Type,Standalone GPT-4o,TrustLoop,Errors Reduced,Error Reduction (%)
+False Positives,125,73,52,41.6
+False Negatives,38,36,2,5.263157894736842

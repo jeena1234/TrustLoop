@@ -1,0 +1,5 @@
+Evaluator,Precision (%),Recall (%),F1 (%)
+IBM Granite (2026) — GPT-4o,60.5,62.2,61.3
+Osiris (2025) — GPT-4o,44.6,71.0,54.8
+Standalone GPT-4o,49.39,76.25,59.95
+TrustLoop,62.94,77.5,69.47

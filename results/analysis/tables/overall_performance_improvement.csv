@@ -1,0 +1,11 @@
+Metric,Improvement (%)
+Accuracy Improvement,7.326901941629014
+Precision Improvement,27.434703381251257
+Recall Improvement,1.639344262295082
+F1 Improvement,15.879899916597155
+False Positive Reduction,41.6
+False Negative Reduction,5.263157894736842
+Execution Time Reduction,38.39720481761028
+LLM Request Reduction,69.77777777777779
+Total Token Reduction,69.62548735037424
+API Cost Reduction,68.41355959508927

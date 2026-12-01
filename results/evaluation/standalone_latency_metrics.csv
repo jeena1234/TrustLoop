@@ -1,0 +1,2 @@
+Evaluator,Total Samples,Mean Latency (s),Median Latency (s),P95 Latency (s),Min Latency (s),Max Latency (s),Standard Deviation (s),Total Request Processing Time (s),Total Execution Time (s)
+Standalone GPT-4o,900,2.488451869463312,2.4123916025000653,3.1663218248502742,1.8286757839996424,5.45712010599982,0.37443511472741625,2239.606682516981,2239.950366813
