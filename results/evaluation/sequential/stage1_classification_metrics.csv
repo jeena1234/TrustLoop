@@ -1,0 +1,4 @@
+Evaluator,Total Samples,Evaluated Samples,Share Evaluated (%),Accuracy (%),Precision (%),Recall (%),F1 (%),TN,FP,FN,TP
+HHEM,900,636,70.67,92.3,72.63,75.0,73.8,518,26,23,69
+LettuceDetect,900,264,29.33,73.86,49.43,63.24,55.48,152,44,25,43
+Sequential Stage 1,900,783,87.0,90.17,67.74,57.27,62.07,643,30,47,63
