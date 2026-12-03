@@ -1,0 +1,2 @@
+total_samples,hhem_calls,lettuce_calls,hhem_inference_seconds,lettuce_inference_seconds,combined_inference_seconds,average_inference_seconds
+900,900,264,861.2657199889995,167.4256428670019,1028.6913628560014,1.142990403173335
