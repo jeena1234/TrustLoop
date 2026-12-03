@@ -30,6 +30,8 @@ results/*
 !results/.gitkeep
 !results/stage1/
 !results/stage2/
+!results/stage1_sequential/
+!results/stage1_sequential/*.csv
 !results/standalone/
 !results/evaluation/
 !results/analysis/

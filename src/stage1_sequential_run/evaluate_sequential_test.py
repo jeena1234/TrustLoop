@@ -60,15 +60,15 @@ def evaluate():
             labels=["GROUNDED", "HALLUCINATED"]
         ))
 
-    output = Path("results")
-    output.mkdir(exist_ok=True)
+    output = Path("results/stage1_sequential")
+    output.mkdir(parents=True, exist_ok=True)
 
     results.to_csv(
         output / "sequential_hybrid_test_results.csv",
         index=False,
     )
 
-    print("\nSaved: results/sequential_hybrid_test_results.csv")
+    print("\nSaved: results/stage1_sequential/sequential_hybrid_test_results.csv")
 
 
 if __name__ == "__main__":
